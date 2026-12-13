@@ -4,3 +4,5 @@ No code No pain
 experiment with amend
 second line for amend
 Еще одна правка
+Незаконченная правка
+Незаконченная правка
