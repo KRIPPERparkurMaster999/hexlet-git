@@ -1,3 +1,5 @@
 # Мой первый репозиторий
 Новое описание проекта
 No code No pain
+experiment with amend
+second line for amend
