@@ -1,3 +1,3 @@
-git is awesome!
+git is awesome!.
 Дополнительная строка в INFO
 experiment with amend
