@@ -11,3 +11,4 @@ second line for amend
 =======
 Вторая пачка
 >>>>>>> Stashed changes
+Мой первый PR от KRIPPERparkurMaster999
